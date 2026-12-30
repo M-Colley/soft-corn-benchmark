@@ -192,3 +192,5 @@ picks its best, also with a tuned probe; −0.025 on DeBERTa-v3, −0.020 on RoB
 see `REPORT.md` section 5. The report is a file in the repo; the artifact page of
 the first run (https://claude.ai/artifact/XS6aBbHJtvAdPdYNoA9xCH) is out of date. Next steps:
 `FUTURE_WORK.md`.
+
+@AGENTS.md
